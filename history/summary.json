@@ -4,35 +4,37 @@
     "url": "https://api.stelcount.fans",
     "icon": "https://icons.duckduckgo.com/ip3/api.stelcount.fans.ico",
     "slug": "stelcount-api-server",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 719,
-    "timeDay": 439,
-    "timeWeek": 572,
-    "timeMonth": 611,
-    "timeYear": 719,
-    "dailyMinutesDown": {}
+    "time": 846,
+    "timeDay": 10056,
+    "timeWeek": 2932,
+    "timeMonth": 1226,
+    "timeYear": 846,
+    "dailyMinutesDown": {
+      "2026-12-20": 1
+    }
   },
   {
     "name": "Squirrel Webhook Server",
     "url": "https://webhook.stelcount.fans",
     "icon": "https://icons.duckduckgo.com/ip3/webhook.stelcount.fans.ico",
     "slug": "squirrel-webhook-server",
-    "status": "up",
-    "uptime": "72.07%",
+    "status": "down",
+    "uptime": "72.25%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "72.07%",
-    "time": 592,
-    "timeDay": 412,
-    "timeWeek": 578,
-    "timeMonth": 620,
-    "timeYear": 592,
+    "uptimeYear": "72.25%",
+    "time": 717,
+    "timeDay": 9901,
+    "timeWeek": 2874,
+    "timeMonth": 1225,
+    "timeYear": 717,
     "dailyMinutesDown": {
       "2026-10-13": 666,
       "2026-10-12": 1440,
@@ -74,7 +76,8 @@
       "2026-09-06": 1440,
       "2026-09-05": 1440,
       "2026-09-04": 1440,
-      "2026-09-03": 237
+      "2026-09-03": 237,
+      "2026-12-20": 0
     }
   }
 ]
